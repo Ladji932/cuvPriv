@@ -1,0 +1,9 @@
+# env
+.env
+Back/.env
+**/.env
+
+# node
+node_modules/
+Back/node_modules/
+**/node_modules/
