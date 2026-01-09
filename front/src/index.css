@@ -1,0 +1,15 @@
+@import "tailwindcss";
+.input {
+  @apply w-full border border-black/15 px-4 py-3 text-base
+         placeholder-black/40 focus:border-black/30 focus:outline-none;
+}
+
+.select {
+  @apply w-full border border-black/20 px-4 py-3 text-base
+         focus:border-black/40 focus:outline-none;
+}
+
+.textarea {
+  @apply w-full resize-none border border-black/15 px-4 py-3 text-base
+         placeholder-black/40 focus:border-black/30 focus:outline-none;
+}
